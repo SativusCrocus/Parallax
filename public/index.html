@@ -1,0 +1,131 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><meta name=referrer content=no-referrer><title>Parallax • Research console</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e16;color:#edf4ff;font:14px Arial,sans-serif;--line:#223040;--mint:#53ecd1;--dim:#99abc1}button,a,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer;text-decoration:none;transition:.18s}button,select{background:#121d2b;border:1px solid #2b394b;border-radius:9px;padding:10px 14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}button:hover,a:hover{color:var(--mint);border-color:#468f90}svg{width:18px;height:18px;vertical-align:middle;flex-shrink:0}aside{width:219px;position:fixed;inset:0 auto 0 0;background:#0d141f;border-right:1px solid var(--line);display:flex;flex-direction:column;padding:23px 15px;overflow:auto}strong{font-size:22px;letter-spacing:-.7px;display:flex;gap:10px;align-items:center;padding:0 10px 29px}strong svg{width:33px;height:33px;color:var(--mint)}small,.mono{font:11px monospace;letter-spacing:1.3px;text-transform:uppercase;color:var(--dim)}aside small{margin:28px 12px 12px}aside button{background:none;border-color:transparent;justify-content:start;color:#afbdd0;gap:12px;margin:2px 0;padding:12px}aside button.active,.active{color:var(--mint);background:#103032;border-color:#1b4546}.grow{flex:1}main{margin-left:219px}header,.row{display:flex;align-items:center;gap:12px}header{height:76px;border-bottom:1px solid var(--line);padding:0 3.5%;color:var(--dim)}header b{color:white}section{max-width:1450px;margin:auto;padding:30px 3.5%}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #21414d;border-radius:19px;background:radial-gradient(ellipse at 85% 50%,#10434c,transparent 58%),linear-gradient(110deg,#101d2d,#0b1724);padding:36px}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(#6bc4d508 1px,transparent 1px),linear-gradient(90deg,#6bc4d508 1px,transparent 1px);background-size:35px 35px;z-index:-2}canvas{position:absolute;right:-43px;top:50%;transform:translateY(-50%);width:450px;z-index:-1;mask-image:linear-gradient(90deg,transparent,black 36%)}h1{font-size:clamp(32px,3.3vw,54px);letter-spacing:-1.9px;margin:13px 0 8px}p{color:#a7b8cc;line-height:1.55;margin:6px 0 14px}.mint,.hero small{color:var(--mint)}.dot{display:inline-block;background:var(--mint);width:7px;height:7px;border-radius:50%;box-shadow:0 0 10px #53ecd180;margin-right:6px}form{background:#080f19;border:1px solid #395361;padding:6px 6px 6px 16px;display:flex;align-items:center;border-radius:12px;gap:10px;max-width:665px;width:74%;margin:24px 0 15px;color:#90a6bc}input,textarea{background:#09111c;border:1px solid var(--line);border-radius:8px;padding:12px;min-width:0;color:white}form input{background:none;border:none;flex:1;padding:8px 0;font-size:16px;outline:none}form:focus-within{border-color:var(--mint)}.primary{background:var(--mint);color:#082122;font-weight:bold;border:0;padding:13px 20px}.primary:hover{background:#97ffe9;color:black}.plain{background:none;border:0;padding:5px;color:var(--dim)}.examples{font-size:13px;color:var(--dim);flex-wrap:wrap;gap:7px}.examples button{font-size:12px;padding:5px 10px;border-radius:20px;background:#172534}.layout{display:grid;grid-template-columns:minmax(0,1fr) 284px;gap:22px;margin-top:27px}.panel{border:1px solid var(--line);background:#0e1622;border-radius:15px;overflow:hidden;align-self:start}.pad,article{padding:21px}h2,h3{letter-spacing:-.5px;margin:0}h2{font-size:19px}h3{font-size:16px;line-height:1.4}article{display:flex;gap:15px;border-top:1px solid var(--line);animation:fade .35s ease;overflow-wrap:anywhere}article:hover{background:#111c29}article p{margin-bottom:5px;font-size:13px}.badge{display:grid;place-items:center;flex:none;width:39px;height:39px;border-radius:11px;font:bold 20px Georgia;background:#233044;color:#dee8f4}.b1{color:#ac99ff;background:#272342}.b2{background:#123339;color:#62e1c8}.b3{color:#ffbf78;background:#392a23}.meta{font-size:12px;color:var(--dim);margin-bottom:7px}.tag{font:11px monospace;border-radius:6px;background:#213043;color:#afc2d6;padding:5px 8px}.source{padding:14px 0;border-bottom:1px solid var(--line);font-size:13px}.source .badge{width:30px;height:30px;font-size:16px;border-radius:8px}.source input{appearance:none;cursor:pointer;width:32px;padding:3px;border:none;border-radius:18px;background:#344457}.source input:before{display:block;content:'';border-radius:50%;width:13px;height:13px;background:#b8c5d3;transition:.2s}.source input:checked{background:#24625c}.source input:checked:before{transform:translateX(13px);background:var(--mint)}dialog{width:min(510px,94%);background:#101b29;border:1px solid #344656;border-radius:16px;color:white;padding:25px}dialog::backdrop{background:#03060ccc;backdrop-filter:blur(4px)}dialog input,textarea,dialog select{width:100%;margin:6px 0 15px}label{color:#b4c6d9}#toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#24404a;color:white;border-radius:10px;padding:13px 20px;z-index:5}#toast:empty{display:none}.wrap{flex-wrap:wrap}.spin{animation:pulse 1s infinite alternate}@keyframes pulse{to{opacity:.35}}@keyframes fade{from{opacity:0;transform:translateY(5px)}}@media(max-width:1100px){.layout{grid-template-columns:1fr}#sources{display:grid;grid-template-columns:1fr 1fr;gap:10px}canvas{opacity:.55}form{width:95%}}@media(max-width:800px){aside{position:static;width:auto;flex-direction:row;align-items:center;padding:10px;overflow:auto;border-bottom:1px solid var(--line)}aside button{flex:none;padding:9px}strong{padding:0 12px 0 0;font-size:18px}aside small,header span:first-child,header .crumb,.hide{display:none}main{margin:0}header{height:58px}section{padding:15px}.hero{padding:23px 17px}canvas{opacity:.29;right:-160px}form{width:100%;padding-left:10px}form button.primary{padding:12px}.pad,article{padding:15px}.layout{margin-top:15px}#sources{grid-template-columns:1fr}.row{gap:8px}article{gap:10px}article .badge{width:30px;height:30px}.examples{font-size:0}.tag{font-size:10px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media print{aside,header,.hero,button,#rail,#toast,select{display:none!important}main{margin:0}.layout{display:block}*{background:white!important;color:black!important;animation:none!important}article{break-inside:avoid}a:after{content:' ' attr(href);font:11px monospace}}
+</style>
+<aside id=nav></aside><main><header id=bar></header><section><div id=hero class=hero><canvas width=900 height=900></canvas><small>◈ &nbsp; Open source intelligence</small><h1>Research console</h1><p>Search public records, publications and reference archives.</p><form id=search><span id=glass></span><input id=q aria-label="Research query" required maxlength=150 placeholder="Search a name, organisation or topic…" autocomplete=off><button class=primary>Search <span id=arrow></span></button></form><div class="row examples">Try a search <button>Ada Lovelace</button><button>NASA</button><button>Quantum computing</button></div></div><div class=layout><div class=panel id=feed></div><div id=rail></div></div></section></main><dialog id=modal></dialog><div id=toast role=status></div>
+<script>
+
+document.addEventListener('change',e=>{
+ const el=e.target
+ if(el.hasAttribute('data-source')){enabled[Number(el.dataset.source)]=el.checked;render()}
+ if(el.hasAttribute('data-filter')){filter=Number(el.value);feed()}
+})
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-op]')
+ if(!b)return
+ const {op,key}=b.dataset
+ switch(op){
+ case 'go':go(key);break
+ case 'edit':edit(Number(key));break
+ case 'start':start(historyList[Number(key)]);break
+ case 'op0':edit(-1);break
+ case 'op1':exportMenu();break
+ case 'op2':help();break
+ case 'op3':wipe();break
+ case 'op4':modal.close();break
+ case 'op5':offline();break
+ case 'op6':report();break
+ case 'op7':csv();break
+ case 'op8':download('Parallax.json',JSON.stringify(saved.map(x=>({...x,provider:names[x.source]})),null,2),'application/json');break
+ case 'op9':modal.close();go('Search');break
+ }
+})
+const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),icons={
+logo:'M12 2 2 8l10 6 10-6z M2 12l10 6 10-6M2 16l10 6 10-6',
+Search:'M19 11a8 8 0 1 1-16 0 8 8 0 1 1 16 0M17 17l5 5',Evidence:'M5 3h14v19l-7-5-7 5z',History:'M3 11a9 9 0 1 1 2 7M3 4v7h6M12 7v6l4 2',Export:'M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6',Add:'M12 4v16M4 12h16',Open:'M6 18 18 6M6 6h12v12',Help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 3l-1 2M12 17v.1',Clear:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15',Edit:'M4 16 17 3l4 4L8 20l-5 1z',Local:'M4 4h16v13H4zM8 21h8M12 17v4'}
+const icon=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'
+$('glass').innerHTML=icon('Search');$('arrow').innerHTML=icon('Open')
+const names=['Wikipedia','Wikidata','Open Library','Crossref','Manual'],badge=i=>'<span class="badge b'+i+'">'+['W','▥','▤','C','+'][i]+'</span>',fields=['Unreviewed','Supported','Disputed','Excluded']
+let page='Search',sample=true,term='Ada Lovelace',filter=-1,run=0,states=[],enabled=[true,true,true,true],historyList=[],saved=[],timer,remember=false
+try{let data=JSON.parse(localStorage.getItem('parallax1'));if(data){if(!Array.isArray(data.saved)||!data.saved.every(x=>fields.includes(x.status)&&Number.isInteger(x.source)&&x.source>=0&&x.source<names.length&&/^https?:[/][/]/.test(x.url))||!Array.isArray(data.historyList)||!data.historyList.every(t=>typeof t==='string'))throw Error()
+saved=data.saved;historyList=data.historyList;remember=true}}catch{}
+function persist(){try{if(remember)localStorage.setItem('parallax1',JSON.stringify({saved,historyList}));else localStorage.removeItem('parallax1')}catch{remember=false;alert('Browser storage unavailable. Export before closing.')}}
+function say(t){$('toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',3200)}
+let results=[
+{source:0,title:'Ada Lovelace',url:'https://en.wikipedia.org/wiki/Ada_Lovelace',detail:'English mathematician and writer known for her notes on Charles Babbage’s Analytical Engine.'},
+{source:1,title:'Ada Lovelace (Q7259)',url:'https://www.wikidata.org/wiki/Q7259',detail:'Structured biographical record • British mathematician and writer (1815–1852).'},
+{source:2,title:'Ada Lovelace and the Analytical Engine',url:'https://openlibrary.org/search?q=Ada+Lovelace+Analytical+Engine',detail:'Catalogue search for books about Lovelace and the early history of computing.'}
+].map(x=>({...x,query:term,sample:true}))
+function go(p){page=p;filter=-1;render();window.scrollTo(0,0)}
+function render(){
+$('nav').innerHTML='<strong>'+icon('logo')+'Parallax</strong><small>Workspace</small>'+['Search','Evidence','History'].map(k=>'<button class="'+(page===k?'active':'')+'" data-op="go" data-key="'+k+'">'+icon(k)+k+(k==='Evidence'?'<span class=grow></span><span class=tag>'+saved.length+'</span>':'')+'</button>').join('')+'<small>Tools</small><button data-op="op0">'+icon('Add')+'Add evidence</button><button data-op="op1">'+icon('Export')+'Export report</button><div class=grow></div><button data-op="op2">'+icon('Help')+'Guide & privacy</button><button data-op="op3">'+icon('Clear')+'Clear session</button>'
+$('bar').innerHTML='<span>Workspace</span><span class=crumb>/</span><b>'+page+'</b><div class=grow></div><button class=plain data-op="op2">'+icon('Local')+(remember?'Local storage':'Session only')+'</button><button data-op="op1">'+icon('Export')+'Export</button>'
+$('hero').hidden=page!=='Search'
+$('rail').innerHTML='<div class="panel pad"><div class=row><h2 class=grow>Sources</h2><span class="mint mono">'+enabled.filter(Boolean).length+' / 4 ON</span></div><div id=sources>'+enabled.map((v,i)=>'<label class="row source">'+badge(i)+'<span class=grow>'+names[i]+'<br><span class="meta '+(states[i]==='Searching…'?'spin':'')+'">'+(states[i]||['Encyclopaedia','Entity records','Book catalogue','Academic works'][i])+'</span></span><input type=checkbox aria-label="'+names[i]+'" '+(v?'checked':'')+' data-source="'+i+'"></label>').join('')+'</div><p style="font-size:12px;margin:15px 0 0">Only selected sources receive your next search. No API keys required.</p></div>'
+feed()
+}
+function feed(){
+let list=page==='Search'?results:saved
+if(page==='History'){$('feed').innerHTML='<h2 class=pad>Recent searches</h2>'+(historyList.map((t,i)=>'<article><button data-op="start" data-key="'+i+'">'+icon('History')+esc(t)+'</button></article>').join('')||'<p class=pad>Your searches will appear here.</p>');return}
+let isSearch=page==='Search',items=list.map((x,i)=>[x,i]).filter(([x])=>filter<0||x.source==filter)
+$('feed').innerHTML='<div class="row pad wrap"><h2>'+(isSearch?(sample?'Sample results':'Results'):'Saved evidence')+'</h2><span class=tag>'+items.length+'</span><div class=grow></div><select aria-label="Filter by source" data-filter><option value="-1">All sources</option>'+names.map((n,i)=>'<option value="'+i+'" '+(filter==i?'selected':'')+'>'+n+'</option>').join('')+'</select></div>'+(isSearch?'<div style="padding:0 20px 15px;overflow-wrap:anywhere" class=meta>'+esc(term)+(sample?' &nbsp; • &nbsp; Curated example':states.includes('Searching…')?' · Searching…':' · '+states.filter(x=>x==='Unavailable').length+' unavailable')+'</div>':'')+
+(items.map(([x,i])=>'<article>'+badge(x.source)+'<div class=grow><div class=meta>'+names[x.source]+(x.sample?' · Sample':'')+(!isSearch?' · '+esc(x.query)+' · '+x.status:'')+'</div><h3><a target=_blank rel="noopener noreferrer" href="'+esc(x.url)+'">'+esc(x.title)+' '+icon('Open')+'</a></h3><p>'+esc(x.detail)+'</p>'+(!isSearch?'<p class=mint>'+esc(x.note)+'</p><div class=meta>'+esc(x.date)+'</div>':'')+'</div><div><button class="plain '+(saved.some(s=>s.url===x.url)?'mint':'')+'" title="'+(isSearch?'Save or review':'Edit evidence')+'" data-op="edit" data-key="'+i+'">'+icon(isSearch?'Evidence':'Edit')+'</button></div></article>').join('')||'<p class=pad>'+(isSearch?(states.includes('Searching…')?'Waiting for sources…':states.includes('Unavailable')?'Some sources could not be reached. Retry or use the direct searches below.':'No matching records. Try another query or filter.'):'Bookmark a result or add evidence manually.')+'</p>')+
+(isSearch?states.map((s,i)=>s==='Unavailable'?'<article><a class=mint target=_blank rel=noreferrer href="'+direct(i,term)+'">Search '+names[i]+' directly ↗</a></article>':'').join(''):'')
+}
+const direct=(i,t)=>['https://en.wikipedia.org/wiki/Special:Search?search=','https://www.wikidata.org/wiki/Special:Search?search=','https://openlibrary.org/search?q=','https://search.crossref.org/?q='][i]+encodeURIComponent(t)
+let controller
+async function start(t){
+t=t.trim();if(!t||!enabled.includes(true))return say('Enter a search and enable at least one source.')
+controller?.abort();controller=new AbortController();let id=++run;term=t;sample=false;results=[];$('q').value=t;historyList=[t,...historyList.filter(v=>v!==t)].slice(0,40);persist()
+states=enabled.map(v=>v?'Searching…':'Off');go('Search')
+let q=encodeURIComponent(t),urls=['https://en.wikipedia.org/w/api.php?action=opensearch&format=json&origin=*&limit=8&search=','https://www.wikidata.org/w/api.php?action=wbsearchentities&language=en&format=json&origin=*&limit=8&search=','https://openlibrary.org/search.json?limit=8&fields=key,title,author_name,first_publish_year&q=','https://api.crossref.org/works?rows=8&select=title,DOI,publisher&query.bibliographic=']
+await Promise.all(urls.map(async(u,i)=>{
+if(!enabled[i])return
+try{
+let r=await fetch(u+q,{credentials:'omit',cache:'no-store',signal:AbortSignal.any([controller.signal,AbortSignal.timeout(12000)])});if(!r.ok)throw Error()
+let d=await r.json();if(id!==run)return
+let rows=[
+()=>d[1].map((v,k)=>[v,d[2][k]||'Wikipedia article',d[3][k]]),
+()=>d.search.map(v=>[v.label+' ('+v.id+')',v.description,'https://www.wikidata.org/wiki/'+v.id]),
+()=>d.docs.map(v=>[v.title,[v.author_name?.slice(0,3).join(', '),v.first_publish_year].filter(Boolean).join(' • '),'https://openlibrary.org'+v.key]),
+()=>d.message.items.map(v=>[v.title?.[0],v.publisher+' • '+v.DOI,'https://doi.org/'+v.DOI])
+][i]()
+let count=0
+for(let [title,detail,url] of rows)if(title&&/^https:\/\//.test(url)&&!results.some(x=>x.url===url)){results.push({title,detail:detail||'',url,source:i,query:t,date:new Date().toISOString()});count++}
+states[i]=count+' records'
+}catch{if(id===run)states[i]='Unavailable'}
+if(id===run)render()
+}))
+}
+$('search').onsubmit=e=>{e.preventDefault();start($('q').value)}
+document.querySelectorAll('.examples button').forEach(b=>b.onclick=()=>start(b.textContent))
+const modal=$('modal')
+function pop(title,body){modal.innerHTML='<div class="row"><h2 class=grow>'+title+'</h2><button data-op="op4">Close</button></div><br>'+body;modal.showModal()}
+function edit(i){
+let x=i<0?{source:4,title:'',detail:'',url:'',query:$('q').value}:page==='Search'?results[i]:saved[i],old=saved.find(v=>v.url===x.url)
+x=old||x
+pop('Review evidence','<label>Record title<input id=title maxlength=300 value="'+esc(x.title)+'"></label><label>Source URL<input id=url type=url '+(i>=0?'readonly':'')+' value="'+esc(x.url)+'"></label><label>Case or query<input id=caseName value="'+esc(x.query)+'"></label><label>Assessment<select id=status>'+fields.map(v=>'<option '+(v===x.status?'selected':'')+'>'+v+'</option>').join('')+'</select></label><label>Notes and corroboration<textarea rows=4 id=notes>'+esc(x.note||'')+'</textarea></label><div class=row><button class=primary id=save>Save evidence</button>'+(old?'<button id=remove>Remove</button>':'')+'</div>')
+if(old)$('remove').onclick=()=>{saved=saved.filter(v=>v!==old);finish('Removed')}
+$('save').onclick=()=>{
+let url;try{url=new URL($('url').value);if(!['http:','https:'].includes(url.protocol)||url.username||url.password)throw Error()}catch{return alert('Enter a valid HTTP or HTTPS address.')}
+if(!$('title').value.trim()||saved.some(v=>v!==old&&v.url===url.href))return alert('Use a title and a unique source URL.')
+let rec={...x,title:$('title').value.trim(),url:url.href,query:$('caseName').value,status:$('status').value,note:$('notes').value,date:x.date||new Date().toISOString(),updated:new Date().toISOString()}
+if(old)saved[saved.indexOf(old)]=rec;else saved.unshift(rec);finish('Evidence saved')
+}}
+function finish(t){persist();modal.close();render();say(t)}
+function help(){pop('Guide & privacy','<p>Search public topics or published work. Each enabled provider receives your query and connection information. Avoid sensitive identifiers. Use public information responsibly and only within your authority.</p><p>Open a title to verify the original. Bookmark it to add notes and assess support. Shared names do not establish identity. Assessments are yours. Dates use UTC.</p><p>Closing or refreshing clears the session by default. Optional storage keeps evidence and recent queries unencrypted in this browser.</p><button id=remember>'+(remember?'Disable and erase local copy':'Remember on this device')+'</button><p>For a standalone copy, download the console and open the HTML file in a modern browser. Live searches need internet.</p><button data-op="op5">Download console</button>')
+$('remember').onclick=()=>{remember=!remember;finish(remember?'Local storage enabled':'Session only')}}
+function wipe(){if(confirm('Erase all evidence and search history from this session and local storage?')){controller?.abort();run++;remember=false;historyList=[];saved=[];results=[];states=[];term='';sample=false;$('q').value='';persist();go('Search')}}
+function download(name,data,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function offline(){let doc=document.documentElement.cloneNode(true);for(let id of ['nav','feed','rail','toast','modal','bar'])doc.querySelector('#'+id).replaceChildren();doc.querySelector('dialog').removeAttribute('open');doc.querySelector('#q').removeAttribute('value');doc.querySelectorAll('script[src]').forEach(x=>x.remove());download('Parallax.html','<!doctype html>'+doc.outerHTML,'text/html')}
+function exportMenu(){pop('Export report','<p>'+saved.length+' saved records across all queries, including any sample or excluded records. Exports contain your notes.</p>'+(saved.length?'<div class="row wrap"><button data-op="op6">Print / PDF</button><button data-op="op7">CSV</button><button data-op="op8">JSON</button></div>':'<button data-op="op9">Find evidence</button>'))}
+function report(){modal.close();go('Evidence');window.print()}
+function csv(){let keys=['provider','query','title','url','detail','date','updated','status','note','sample'];download('Parallax.csv','\ufeff'+[keys.join(','),...saved.map(x=>keys.map(k=>{let v=String(k==='provider'?names[x.source]:x[k]??'');return '"'+(/^[\s]*[=+@-]/.test(v)?"'":'')+v.replaceAll('"','""')+'"'}).join(','))].join('\r\n'),'text/csv')}
+render()
+const ctx=document.querySelector('canvas').getContext('2d')
+ctx.scale(2,2);ctx.translate(225,225)
+const land=[[-17,36,10,37,35,31,52,10,41,-10,32,-32,17,-35,9,-12,9,3,-17,13],[-10,36,0,50,12,56,22,71,38,70,44,55,68,77,145,72,178,65,136,44,120,23,107,6,90,25,78,7,66,24,55,16,34,34,26,41,12,37],[113,-22,136,-11,153,-24,145,-39,115,-34],[-168,68,-120,73,-80,77,-54,51,-78,33,-83,9,-106,20,-128,51,-162,54],[-81,11,-52,4,-35,-6,-65,-55,-76,-25],[-56,60,-73,81,-22,83,-25,67],[-10,50,-7,59,2,52],[43,-25,49,-12,50,-22]]
+let pts=[]
+for(let y=-85;y<86;y+=1.55)for(let x=-180;x<180;x+=1.55/Math.cos(y*Math.PI/180)){
+let inside=land.some(a=>{let c=false;for(let i=0,j=a.length-2;i<a.length;j=i,i+=2)if((a[i+1]>y)!=(a[j+1]>y)&&x<(a[j]-a[i])*(y-a[i+1])/(a[j+1]-a[i+1])+a[i])c=!c;return c})
+if(inside)pts.push([x*Math.PI/180,y*Math.PI/180])}
+let last=-100
+function globe(t){
+if(t-last>55){last=t;ctx.clearRect(-225,-225,450,450)
+for(let i=0;i<5;i++){ctx.beginPath();ctx.strokeStyle='#5ceadb40';ctx.ellipse(0,0,154+i*16,i===0?154:60+i*15,-.55+i*.24,0,7);ctx.stroke()}
+for(let [x,y] of pts){x-=.33+t*.000045;let z=Math.cos(x)*Math.cos(y),v=Math.sin(y);if(z*.9+v*.43<0)continue;ctx.fillStyle='#53f6d2';ctx.globalAlpha=.4+.53*Math.max(0,z);ctx.fillRect(153*Math.sin(x)*Math.cos(y),153*(z*.43-v*.9),2.3,2.3)}
+ctx.globalAlpha=1
+for(let [x,y] of [[-60,-61],[53,-15],[-31,54],[95,-80]]){ctx.beginPath();ctx.strokeStyle='#75ffde88';ctx.arc(x,y,6+(t/150+x+100)%12,0,7);ctx.stroke();ctx.beginPath();ctx.fillStyle='#b4fff5';ctx.arc(x,y,3,0,7);ctx.fill()}}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(globe)}
+globe(0)
+</script></html>

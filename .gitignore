@@ -1,0 +1,8 @@
+.env*
+.vercel/
+node_modules/
+*.pem
+*.key
+*.csv
+Parallax.json
+.DS_Store
